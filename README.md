@@ -136,7 +136,7 @@ Although we removed Dana, we only removed her from the Finance group.
 
 ![Finance after removing Dana](screenshots/18-finance-after-dana.png)
 
-Dana still shows as a user, and her account is still active.
+Dana still shows as a user, and her account is still active. This should be escalated to IT to disable her account.
 
 ![Dana's account is still active](screenshots/19-dana-still-active.png)
 
