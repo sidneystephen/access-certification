@@ -16,7 +16,7 @@ Put a group on a review schedule, decide who still belongs in it, act on what yo
 
 ### Setting up akadmin as the reviewer
 
-At the start, Finance has 3 members and Finance Managers has 0.
+At the start, Finance has 3 members.
 
 ![Groups before the review](screenshots/01-groups-before.png)
 
