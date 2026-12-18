@@ -170,7 +170,7 @@ The notifications show "Review initiated" when the review opened and "Review com
 
 ![Notifications](screenshots/25-notifications.png)
 
-The Lifecycle tab now shows the review as Reviewed, with my note, and the next review date: 3/17/2027.
+The Lifecycle tab now shows the review as Reviewed, with my note, and the next review date: 12/17/2027.
 
 ![Lifecycle tab showing Reviewed](screenshots/26-lifecycle-reviewed.png)
 
